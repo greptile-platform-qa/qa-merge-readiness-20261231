@@ -1,0 +1,1 @@
+{"name":"QA readiness","on":["pull_request"],"jobs":{"passing-check":{"runs-on":"ubuntu-latest","steps":[{"run":"echo QA-passing"}]},"blocking-check":{"runs-on":"ubuntu-latest","steps":[{"run":"exit 1"}]}}}
